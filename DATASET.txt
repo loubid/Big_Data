@@ -1,0 +1,33 @@
+Dataset Information
+===================
+
+Dataset Name:
+E-Commerce Global
+
+Dataset Source:
+Kaggle
+
+Dataset URL:
+https://www.kaggle.com/datasets/akrambelha/global-e-commerce-dataset-1m-records-20242026
+
+Selected Dataset File:
+ecommerce_dataset_+1m.csv
+
+File Format:
+CSV
+
+Dataset Description:
+A synthetic global e-commerce transactions dataset containing
+approximately 1 million records and 62 columns, covering the
+period from February 2024 to February 2026.
+
+Selection Note:
+The downloaded archive contains two files:
+1. ecommerce_dataset_+1m.csv
+2. ecommerce_dataset_+1m.xlsx
+
+We selected the CSV file for this project because it will be
+used as the main input for our Big Data processing and analysis
+with Apache Spark and Hadoop.
+
+The Excel file is not used in this project.
